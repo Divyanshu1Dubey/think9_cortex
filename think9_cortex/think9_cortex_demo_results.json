@@ -1,0 +1,424 @@
+{
+  "consumer_intelligence": {
+    "signals_ingested": 50,
+    "trends_detected": 8,
+    "top_trend": {
+      "topic": "personal_care",
+      "category": "personal_care",
+      "burst_score": 1.0,
+      "confidence": 0.7,
+      "count": 7,
+      "sentiment_ratio": 0.0,
+      "brands_involved": [
+        "zenmind",
+        "purewell",
+        "nourishwell",
+        "fitfuel",
+        "beautybloom",
+        "livgreen"
+      ],
+      "source_diversity": 0.857,
+      "engagement_per_signal": 288.0,
+      "urgency": "this_week"
+    },
+    "market_pulse": {
+      "generated_at": "2026-08-14T07:19:38.246802+00:00",
+      "total_signals_24h": 50,
+      "brands_monitored": 15,
+      "brand_sentiment": {
+        "ecowear": {
+          "avg_sentiment": 0.355,
+          "signal_count": 4,
+          "sentiment_distribution": {}
+        },
+        "earthstyle": {
+          "avg_sentiment": 0.0,
+          "signal_count": 2,
+          "sentiment_distribution": {}
+        },
+        "nourishwell": {
+          "avg_sentiment": 0.0,
+          "signal_count": 5,
+          "sentiment_distribution": {
+            "neutral": 11,
+            "positive": 3,
+            "negative": 1
+          }
+        },
+        "stylehub": {
+          "avg_sentiment": 0.179,
+          "signal_count": 3,
+          "sentiment_distribution": {
+            "positive": 6,
+            "neutral": 9
+          }
+        },
+        "fitfuel": {
+          "avg_sentiment": -0.116,
+          "signal_count": 3,
+          "sentiment_distribution": {
+            "neutral": 11,
+            "positive": 3,
+            "negative": 1
+          }
+        },
+        "dailyfuel": {
+          "avg_sentiment": 0.166,
+          "signal_count": 3,
+          "sentiment_distribution": {}
+        },
+        "beautybloom": {
+          "avg_sentiment": 0.189,
+          "signal_count": 6,
+          "sentiment_distribution": {}
+        },
+        "freshbasket": {
+          "avg_sentiment": 0.166,
+          "signal_count": 3,
+          "sentiment_distribution": {
+            "neutral": 11,
+            "positive": 3,
+            "negative": 1
+          }
+        },
+        "skinlabs": {
+          "avg_sentiment": 0.099,
+          "signal_count": 3,
+          "sentiment_distribution": {}
+        },
+        "purewell": {
+          "avg_sentiment": 0.0,
+          "signal_count": 3,
+          "sentiment_distribution": {}
+        },
+        "livgreen": {
+          "avg_sentiment": 0.0,
+          "signal_count": 3,
+          "sentiment_distribution": {}
+        },
+        "vistara": {
+          "avg_sentiment": 0.297,
+          "signal_count": 6,
+          "sentiment_distribution": {
+            "positive": 6,
+            "neutral": 9
+          }
+        },
+        "nutriflow": {
+          "avg_sentiment": 0.348,
+          "signal_count": 1,
+          "sentiment_distribution": {}
+        },
+        "glowcraft": {
+          "avg_sentiment": -0.033,
+          "signal_count": 4,
+          "sentiment_distribution": {
+            "neutral": 9,
+            "positive": 3,
+            "negative": 1
+          }
+        },
+        "zenmind": {
+          "avg_sentiment": 0.0,
+          "signal_count": 1,
+          "sentiment_distribution": {
+            "neutral": 7
+          }
+        }
+      },
+      "trending_topics": [
+        "personal_care",
+        "skincare",
+        "natural",
+        "food_beverage",
+        "organic",
+        "sustainable",
+        "fashion",
+        "sunscreen"
+      ],
+      "signal_sources": {
+        "twitter": 6,
+        "flipkart_review": 11,
+        "youtube_comment": 5,
+        "instagram": 7,
+        "google_review": 6,
+        "amazon_review": 9,
+        "reddit_india": 6
+      },
+      "overall_mood": 0.121
+    }
+  },
+  "supply_chain": {
+    "quotes_processed": 30,
+    "materials_tracked": 12,
+    "volume_bundle_opportunities": 3,
+    "total_savings_potential_inr": 24471605.6,
+    "active_risks": 0
+  },
+  "decision_velocity": {
+    "documents_indexed": 15,
+    "queries_tested": 4,
+    "query_results": [
+      {
+        "query": "What was our pricing strategy for the Glowcraft launch?",
+        "docs_found": 2,
+        "confidence": 0.29627528021111726,
+        "recommendation": "Based on 2 relevant documents, key themes: pricing, formulation, strategy. Proceed with documented best practices but validate for current context."
+      },
+      {
+        "query": "Legal requirements for cosmetic product claims in India",
+        "docs_found": 2,
+        "confidence": 0.25018169280925406,
+        "recommendation": "Based on 2 relevant documents, key themes: compliance, food safety, food products all. Proceed with documented best practices but validate for current"
+      },
+      {
+        "query": "Vendor selection criteria for packaging suppliers",
+        "docs_found": 3,
+        "confidence": 0.20073749442155434,
+        "recommendation": "Based on 3 relevant documents, key themes: solutions, packwell industries, vendor, step, vendor onboarding. Proceed with documented best practices but"
+      },
+      {
+        "query": "Q3 brand growth targets and performance review",
+        "docs_found": 0,
+        "confidence": 0.0,
+        "recommendation": "No relevant knowledge found. Consider ingesting documents related to this query."
+      }
+    ],
+    "vocabulary_size": 960
+  },
+  "creative_intelligence": {
+    "assets_generated": 8,
+    "avg_compliance": 0.681,
+    "pass_rate": 0.0,
+    "brands_served": 7,
+    "sample_assets": [
+      {
+        "brand": "glowcraft",
+        "headline": "Science meets self-care.",
+        "compliance": 0.9,
+        "status": "pending_approval"
+      },
+      {
+        "brand": "nourishwell",
+        "headline": "Eat well, live well.",
+        "compliance": 0.9,
+        "status": "pending_approval"
+      },
+      {
+        "brand": "fitfuel",
+        "headline": "Fuel your potential.",
+        "compliance": 0.65,
+        "status": "compliance_check"
+      }
+    ]
+  },
+  "feedback_hub": {
+    "feedback_ingested": 60,
+    "patterns_detected": 5,
+    "top_patterns": [
+      {
+        "category": "question",
+        "count_7d": 43,
+        "count_24h": 43,
+        "rate": 0.717,
+        "acceleration": 7.0,
+        "severity": "HIGH",
+        "brands_affected": [
+          "zenmind",
+          "dailyfuel",
+          "fitfuel",
+          "nourishwell",
+          "stylehub",
+          "skinlabs",
+          "freshbasket",
+          "purewell",
+          "glowcraft",
+          "beautybloom",
+          "vistara"
+        ]
+      },
+      {
+        "category": "complaint",
+        "count_7d": 4,
+        "count_24h": 4,
+        "rate": 0.067,
+        "acceleration": 7.0,
+        "severity": "MEDIUM",
+        "brands_affected": [
+          "stylehub",
+          "purewell",
+          "nourishwell"
+        ]
+      },
+      {
+        "category": "suggestion",
+        "count_7d": 4,
+        "count_24h": 4,
+        "rate": 0.067,
+        "acceleration": 7.0,
+        "severity": "MEDIUM",
+        "brands_affected": [
+          "skinlabs",
+          "fitfuel",
+          "glowcraft",
+          "vistara"
+        ]
+      }
+    ],
+    "portfolio_overview": {
+      "brands_monitored": 11,
+      "total_feedback": 60,
+      "portfolio_avg_sentiment": 0.038,
+      "brand_health_scores": {
+        "dailyfuel": 74.2,
+        "beautybloom": 71.4,
+        "vistara": 81.5,
+        "nourishwell": 74.9,
+        "stylehub": 71.8,
+        "purewell": 63.9,
+        "zenmind": 83.2,
+        "glowcraft": 82.9,
+        "skinlabs": 81.0,
+        "fitfuel": 81.7,
+        "freshbasket": 80.5
+      },
+      "critical_patterns": [
+        {
+          "category": "question",
+          "count_7d": 43,
+          "count_24h": 43,
+          "rate": 0.717,
+          "acceleration": 7.0,
+          "severity": "HIGH",
+          "brands_affected": [
+            "zenmind",
+            "dailyfuel",
+            "fitfuel",
+            "nourishwell",
+            "stylehub",
+            "skinlabs",
+            "freshbasket",
+            "purewell",
+            "glowcraft",
+            "beautybloom",
+            "vistara"
+          ]
+        }
+      ],
+      "open_critical_items": 6,
+      "resolution_rate": 0.0
+    },
+    "brand_health_checks": {
+      "glowcraft": {
+        "brand": "glowcraft",
+        "score": 82.9,
+        "sentiment_score": 22.9,
+        "stability_score": 30.0,
+        "safety_score": 30.0,
+        "total_feedback_7d": 4,
+        "negative_rate": 0.0,
+        "critical_rate": 0.0,
+        "avg_sentiment": 0.145,
+        "top_issues": [
+          [
+            "question",
+            2
+          ],
+          [
+            "suggestion",
+            1
+          ],
+          [
+            "compliment",
+            1
+          ]
+        ],
+        "verdict": "Healthy"
+      },
+      "nourishwell": {
+        "brand": "nourishwell",
+        "score": 74.9,
+        "sentiment_score": 19.9,
+        "stability_score": 30.0,
+        "safety_score": 25.0,
+        "total_feedback_7d": 6,
+        "negative_rate": 0.0,
+        "critical_rate": 16.7,
+        "avg_sentiment": -0.005,
+        "top_issues": [
+          [
+            "question",
+            4
+          ],
+          [
+            "complaint",
+            1
+          ],
+          [
+            "delivery",
+            1
+          ]
+        ],
+        "verdict": "Attention Needed"
+      },
+      "fitfuel": {
+        "brand": "fitfuel",
+        "score": 81.7,
+        "sentiment_score": 21.7,
+        "stability_score": 30.0,
+        "safety_score": 30.0,
+        "total_feedback_7d": 5,
+        "negative_rate": 0.0,
+        "critical_rate": 0.0,
+        "avg_sentiment": 0.084,
+        "top_issues": [
+          [
+            "question",
+            2
+          ],
+          [
+            "delivery",
+            1
+          ],
+          [
+            "pricing",
+            1
+          ],
+          [
+            "suggestion",
+            1
+          ]
+        ],
+        "verdict": "Healthy"
+      },
+      "vistara": {
+        "brand": "vistara",
+        "score": 81.5,
+        "sentiment_score": 21.5,
+        "stability_score": 30.0,
+        "safety_score": 30.0,
+        "total_feedback_7d": 6,
+        "negative_rate": 0.0,
+        "critical_rate": 0.0,
+        "avg_sentiment": 0.077,
+        "top_issues": [
+          [
+            "question",
+            5
+          ],
+          [
+            "suggestion",
+            1
+          ]
+        ],
+        "verdict": "Healthy"
+      }
+    }
+  },
+  "system_metrics": {
+    "events_published": 13232,
+    "events_delivered": 13230,
+    "avg_latency_ms": 0.0,
+    "events_dropped": 0
+  }
+}
